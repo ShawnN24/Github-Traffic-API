@@ -4,7 +4,7 @@
       "repo": "AI-Resume-Parser",
       "total_views": 115,
       "total_uniques": 50,
-      "last_updated": "2026-11-30T20:56:40.913952"
+      "last_updated": "2026-12-02T05:31:36.060756"
     },
     "timeline": [
       {
@@ -1906,15 +1906,25 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-01",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
   "CaptionMate": {
     "traffic": {
       "repo": "CaptionMate",
-      "total_views": 81,
-      "total_uniques": 38,
-      "last_updated": "2026-11-24T19:26:24.608065"
+      "total_views": 82,
+      "total_uniques": 39,
+      "last_updated": "2026-12-02T05:31:36.707681"
     },
     "timeline": [
       {
@@ -3776,6 +3786,41 @@
         "date": "2026-11-23",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-24",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-11-25",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-11-26",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-11-27",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-11-28",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-11-29",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 1,
+        "uniques": 1
       }
     ]
   },
@@ -3784,7 +3829,7 @@
       "repo": "cse445_a4",
       "total_views": 2,
       "total_uniques": 2,
-      "last_updated": "2026-11-30T20:56:42.292254"
+      "last_updated": "2026-12-02T05:31:37.181028"
     },
     "timeline": [
       {
@@ -5541,6 +5586,11 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -5549,7 +5599,7 @@
       "repo": "CSE559-Drug-Prediction-Proj",
       "total_views": 10,
       "total_uniques": 7,
-      "last_updated": "2026-11-30T20:56:43.117389"
+      "last_updated": "2026-12-02T05:31:37.711019"
     },
     "timeline": [
       {
@@ -7296,6 +7346,11 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -7304,7 +7359,7 @@
       "repo": "Github-Traffic-API",
       "total_views": 190,
       "total_uniques": 33,
-      "last_updated": "2026-11-30T20:56:43.781980"
+      "last_updated": "2026-12-02T05:31:38.138884"
     },
     "timeline": [
       {
@@ -9166,6 +9221,11 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -9174,7 +9234,7 @@
       "repo": "KIROHACKS2026",
       "total_views": 124,
       "total_uniques": 12,
-      "last_updated": "2026-11-30T20:56:44.487708"
+      "last_updated": "2026-12-02T05:31:38.587029"
     },
     "timeline": [
       {
@@ -10341,6 +10401,16 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-01",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -10349,7 +10419,7 @@
       "repo": "Neetcode_DSA-a-Day",
       "total_views": 129,
       "total_uniques": 35,
-      "last_updated": "2026-11-30T20:56:45.212827"
+      "last_updated": "2026-12-02T05:31:39.047262"
     },
     "timeline": [
       {
@@ -12261,6 +12331,11 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -12269,7 +12344,7 @@
       "repo": "PoolHeaterScheduler",
       "total_views": 5,
       "total_uniques": 1,
-      "last_updated": "2026-11-30T20:56:45.984911"
+      "last_updated": "2026-12-02T05:31:39.484569"
     },
     "timeline": [
       {
@@ -14026,6 +14101,11 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -14034,7 +14114,7 @@
       "repo": "PortFlow",
       "total_views": 452,
       "total_uniques": 92,
-      "last_updated": "2026-11-30T20:56:46.655609"
+      "last_updated": "2026-12-02T05:31:39.920920"
     },
     "timeline": [
       {
@@ -16031,6 +16111,11 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -16039,7 +16124,7 @@
       "repo": "portflow-portfolio",
       "total_views": 79,
       "total_uniques": 11,
-      "last_updated": "2026-11-30T20:56:47.322547"
+      "last_updated": "2026-12-02T05:31:40.316346"
     },
     "timeline": [
       {
@@ -17836,6 +17921,16 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-01",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -17844,7 +17939,7 @@
       "repo": "ShawnPortfolio",
       "total_views": 0,
       "total_uniques": 0,
-      "last_updated": "2026-11-30T20:56:47.978804"
+      "last_updated": "2026-12-02T05:31:40.808578"
     },
     "timeline": [
       {
@@ -19596,6 +19691,16 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-01",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -19604,7 +19709,7 @@
       "repo": "sunhacks2025",
       "total_views": 112,
       "total_uniques": 29,
-      "last_updated": "2026-11-30T20:56:48.602349"
+      "last_updated": "2026-12-02T05:31:41.285500"
     },
     "timeline": [
       {
@@ -21406,6 +21511,16 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-01",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -21414,7 +21529,7 @@
       "repo": "TabStack-ChromeExtension",
       "total_views": 17,
       "total_uniques": 7,
-      "last_updated": "2026-11-30T20:56:49.243890"
+      "last_updated": "2026-12-02T05:31:41.729713"
     },
     "timeline": [
       {
@@ -23186,6 +23301,16 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-01",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -23194,7 +23319,7 @@
       "repo": "trustmed-ai",
       "total_views": 323,
       "total_uniques": 16,
-      "last_updated": "2026-11-30T20:56:49.926908"
+      "last_updated": "2026-12-02T05:31:42.164976"
     },
     "timeline": [
       {
@@ -24421,6 +24546,11 @@
         "date": "2026-11-29",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -24429,7 +24559,7 @@
       "repo": "WeatherApp",
       "total_views": 5,
       "total_uniques": 1,
-      "last_updated": "2026-11-30T20:56:50.670632"
+      "last_updated": "2026-12-02T05:31:42.547834"
     },
     "timeline": [
       {
@@ -26169,6 +26299,11 @@
       },
       {
         "date": "2026-11-29",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-11-30",
         "views": 0,
         "uniques": 0
       }
