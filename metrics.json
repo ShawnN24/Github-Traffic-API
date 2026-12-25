@@ -2,9 +2,9 @@
   "AI-Resume-Parser": {
     "traffic": {
       "repo": "AI-Resume-Parser",
-      "total_views": 122,
-      "total_uniques": 56,
-      "last_updated": "2026-12-23T15:37:03.049043"
+      "total_views": 123,
+      "total_uniques": 57,
+      "last_updated": "2026-12-25T15:32:35.529916"
     },
     "timeline": [
       {
@@ -2021,6 +2021,16 @@
         "date": "2026-12-22",
         "views": 1,
         "uniques": 1
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 1,
+        "uniques": 1
       }
     ]
   },
@@ -2029,7 +2039,7 @@
       "repo": "CaptionMate",
       "total_views": 83,
       "total_uniques": 40,
-      "last_updated": "2026-12-23T15:37:03.853893"
+      "last_updated": "2026-12-25T15:32:36.253920"
     },
     "timeline": [
       {
@@ -4036,6 +4046,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -4044,7 +4064,7 @@
       "repo": "cse445_a4",
       "total_views": 2,
       "total_uniques": 2,
-      "last_updated": "2026-12-23T15:37:04.719133"
+      "last_updated": "2026-12-25T15:32:37.033605"
     },
     "timeline": [
       {
@@ -5916,6 +5936,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -5924,7 +5954,7 @@
       "repo": "CSE559-Drug-Prediction-Proj",
       "total_views": 10,
       "total_uniques": 7,
-      "last_updated": "2026-12-23T15:37:05.527064"
+      "last_updated": "2026-12-25T15:32:37.806223"
     },
     "timeline": [
       {
@@ -7786,6 +7816,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -7794,7 +7834,7 @@
       "repo": "Github-Traffic-API",
       "total_views": 192,
       "total_uniques": 35,
-      "last_updated": "2026-12-23T15:37:06.349983"
+      "last_updated": "2026-12-25T15:32:38.559784"
     },
     "timeline": [
       {
@@ -9771,6 +9811,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -9779,7 +9829,7 @@
       "repo": "KIROHACKS2026",
       "total_views": 124,
       "total_uniques": 12,
-      "last_updated": "2026-12-23T15:37:07.136439"
+      "last_updated": "2026-12-25T15:32:39.307659"
     },
     "timeline": [
       {
@@ -11061,6 +11111,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -11069,7 +11129,7 @@
       "repo": "Neetcode_DSA-a-Day",
       "total_views": 129,
       "total_uniques": 35,
-      "last_updated": "2026-12-24T15:32:00.829405"
+      "last_updated": "2026-12-25T15:32:40.098842"
     },
     "timeline": [
       {
@@ -13101,6 +13161,11 @@
         "date": "2026-12-23",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -13109,7 +13174,7 @@
       "repo": "PoolHeaterScheduler",
       "total_views": 6,
       "total_uniques": 2,
-      "last_updated": "2026-12-23T15:37:08.790499"
+      "last_updated": "2026-12-25T15:32:40.845233"
     },
     "timeline": [
       {
@@ -14981,15 +15046,25 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
   "PortFlow": {
     "traffic": {
       "repo": "PortFlow",
-      "total_views": 452,
-      "total_uniques": 92,
-      "last_updated": "2026-12-23T15:37:09.630702"
+      "total_views": 454,
+      "total_uniques": 94,
+      "last_updated": "2026-12-25T15:32:41.562856"
     },
     "timeline": [
       {
@@ -17101,6 +17176,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 2,
+        "uniques": 2
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -17109,7 +17194,7 @@
       "repo": "portflow-portfolio",
       "total_views": 79,
       "total_uniques": 11,
-      "last_updated": "2026-12-23T15:37:10.421793"
+      "last_updated": "2026-12-25T15:32:42.497560"
     },
     "timeline": [
       {
@@ -19021,6 +19106,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -19029,7 +19124,7 @@
       "repo": "ShawnPortfolio",
       "total_views": 0,
       "total_uniques": 0,
-      "last_updated": "2026-12-23T15:37:11.251359"
+      "last_updated": "2026-12-25T15:32:43.230555"
     },
     "timeline": [
       {
@@ -20896,6 +20991,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -20904,7 +21009,7 @@
       "repo": "sunhacks2025",
       "total_views": 112,
       "total_uniques": 29,
-      "last_updated": "2026-12-23T15:37:12.090385"
+      "last_updated": "2026-12-25T15:32:43.996928"
     },
     "timeline": [
       {
@@ -22821,6 +22926,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -22829,7 +22944,7 @@
       "repo": "TabStack-ChromeExtension",
       "total_views": 17,
       "total_uniques": 7,
-      "last_updated": "2026-12-23T15:37:12.887427"
+      "last_updated": "2026-12-25T15:32:44.804384"
     },
     "timeline": [
       {
@@ -24716,6 +24831,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -24724,7 +24849,7 @@
       "repo": "trustmed-ai",
       "total_views": 323,
       "total_uniques": 16,
-      "last_updated": "2026-12-23T15:37:13.685895"
+      "last_updated": "2026-12-25T15:32:45.521662"
     },
     "timeline": [
       {
@@ -26066,6 +26191,16 @@
         "date": "2026-12-22",
         "views": 0,
         "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
+        "views": 0,
+        "uniques": 0
       }
     ]
   },
@@ -26074,7 +26209,7 @@
       "repo": "WeatherApp",
       "total_views": 5,
       "total_uniques": 1,
-      "last_updated": "2026-12-23T15:37:14.454068"
+      "last_updated": "2026-12-25T15:32:46.367741"
     },
     "timeline": [
       {
@@ -27929,6 +28064,16 @@
       },
       {
         "date": "2026-12-22",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-23",
+        "views": 0,
+        "uniques": 0
+      },
+      {
+        "date": "2026-12-24",
         "views": 0,
         "uniques": 0
       }
